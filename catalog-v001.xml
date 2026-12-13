@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<catalog prefer="public" xmlns="urn:oasis:names:tc:entity:xmlns:xml:catalog">
+    <uri id="User Entered Import Resolution" name="https://www.ruh.ac.lk/ontology/tsvo/1.2.0" uri="tourism_sme_viability_ontology"/>
+    <uri id="User Entered Import Resolution" name="https://www.ruh.ac.lk/ontology/tsvo-decision-knowledge/1.2.0" uri="tsvo-decision-knowledge"/>
+    <group id="Folder Repository, directory=, recursive=true, Auto-Update=true, version=2" prefer="public"/>
+</catalog>
